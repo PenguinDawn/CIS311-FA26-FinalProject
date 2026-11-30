@@ -15,11 +15,11 @@
     href="https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&family=Just+Another+Hand&family=Lato:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="dist/output.css">
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="input.css">
+
 </head>
 
-<body class>
+<body>
   <!-- SVG sprite: each <symbol> is drawn wherever <use href="#icon-..."> appears. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="icon-menu" viewBox="0 0 24 24">
@@ -56,83 +56,274 @@
     </symbol>
   </svg>
 
- 
-
-  <!-- ===================== HEADER ===================== -->
-  
-
-  <!-- ===================== MOBILE MENU (native dialog) ===================== -->
-
-
-  <main id="main">
-    <!-- ===================== HERO ===================== -->
-   
-
-    <!-- ===================== PRODUCT ===================== -->
-    
-
-    <!-- ===================== PARALLAX BANNER ===================== -->
-   
-
-
-    <!-- ===================== MORE FLAVORS ===================== -->
- 
-
-    <!-- ===================== TESTIMONIALS ===================== -->
-    
-  </main>
-
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="">
-    
-
-    <nav aria-label="Footer">
-      <ul>
-        <li><a class="hover:opacity-70" href="#">Snack'n Waffles</a></li>
-        <li><a class="hover:opacity-70" href="#">Stuffed</a></li>
-        <li><a class="hover:opacity-70" href="#">Find us</a></li>
-        <li><a class="hover:opacity-70" href="#">Food service</a></li>
-        <li><a class="hover:opacity-70" href="#">About us</a></li>
-        <li><a class="hover:opacity-70" href="#">FAQ</a></li>
-        <li><a class="hover:opacity-70" href="#">Contact</a></li>
+  <header class="blueberry-bg">
+    <svg class="ham" aria-hidden="true">
+      <use href="#icon-menu"/>
+    </svg>
+    <nav>
+      <ul class="nav">
+        <li><a href="">SNACK'N WAFFLES</a></li>
+        <li><a>STUFFED WAFFLES</a></li>
+        <li><a>FOOD SERVICE</a></li>
       </ul>
     </nav>
+    <a class="logo-holder" href="#">
+      <img src="assets/wafflelogo.webp" class="logo">
+    </a>
+    <a class="search">
+      <img src="assets/thicksearch.svg" width="28px" />
+    </a>
+  </header>
 
-    <img class="" src="assets/images/logo-white.png" alt="Snack'n Waffles" width="400" height="400"
-      loading="lazy">
+  <main>
+    <section class="hero blueberry-bg">
+      <img src="assets/blueberrywaffle.webp" class="hero-waffle" />
+      <div class="middle">
+        <h1 class="hero-header"><span class="padding-side">WILD</span> <br />BLUEBERRY!</h1>
+        <div class="ready-text">
+          <p class="hero-p">READY TO EAT,</p>
+          <p class="hero-p">ALREADY SWEET</p>
+        </div>
 
-    <ul class="">
+      </div>
+      <img src="assets/blueberrybag.webp" class="hero-bag" />
+    </section>
+
+    <img src="assets/wave.jpg" class="wave" />
+
+
+    <!-- acccordians work -->
+    <section class="preview">
+
+      <div class="left">
+        <div id="image-preview-holder">
+          <!-- <img src="assets/blueberrybox.webp" id="preview-img"/> -->
+        </div>
+
+        <div class="img-holder">
+          <img src="assets/blueberrybox.webp" id="1" />
+          <img src="assets/blueberrybag.png" id="2" />
+          <img src="assets/blueberrygraphic.jpg" id="3" />
+          <img src="assets/blueberrydish.webp" id="4" />
+          <img src="assets/blueberrymanywaffles.webp" id="5" />
+        </div>
+      </div>
+
+      <div class="right">
+        <h2 class="big-blueberry-header">Wild Blueberry!</h2>
+        <p class="right-p">Phenomenal flavor, straight out of the freezer! Snack'n Waffles are ready to eat,
+          already sweet
+          making
+          them the perfect breakfast, lunch and snack, no matter how much else you have on your plate! </p>
+        <ul>
+          <li>6 individually wrapped Snack'n Waffles per box</li>
+          <li>42% less sugar than waffles with syrup</li>
+          <li>5g of protein</li>
+          <li>Made in a nut free facility</li>
+          <li>No artificial flavors, preservatives or colors added</li>
+          <li>No high fructose corn syrup</li>
+        </ul>
+
+        <div id="ingredient" class="accordian">
+          <h3>INGREDIENTS</h3>
+          <img src="assets/arrowicon.svg" id="ingredient-svg" />
+        </div>
+        <div id="ingredient-body" class="accordian-body hidden">
+          <p>Organic Whole Wheat Flour, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine
+            Mononitrate, Riboflavin, Folic Acid), Beet Sugar, Whole Eggs, Palm Fruit Oil RSPO*, Non-Fat
+            Milk,
+            Blueberry Pieces (Sugar, Organic Wheat Flour, Canola Oil, Wheat Starch, Dextrose, Colored with
+            Fruit
+            Juice, Natural Flavor, Blueberry Solids, Sodium Bicarbonate), Yeast, Butter (Cream, Salt), Salt,
+            Wheat Protein, Natural Flavor, Enzymes.<br /> *Certified Sustainable Palm Oil.</p>
+
+          <p class="bold-accordian">CONTAINS: MILK, EGG, AND WHEAT.</p>
+        </div>
+        <div id="nutrition" class="accordian">
+          <h3>NUTRITION</h3>
+          <img src="assets/arrowicon.svg" id="nutrition-svg" />
+
+        </div>
+        <div id="nutrition-body" class="accodian-body hidden">
+          <table class="table-nutrition">
+            <thead>
+              <tr class="first-head">
+                <th>WILD BLUEBERRY RETAIL NUTRITION FACTS</th>
+                <th></th>
+
+              </tr>
+              <tr>
+                <td>6 servings per container</td>
+                <th> </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Serving Size</td>
+                <td>1 Waffle(55g)</td>
+              </tr>
+              <tr>
+                <td>Calories</td>
+                <td>200</td>
+              </tr>
+              <tr>
+                <td>Total Fat</td>
+                <td>8g (10%DV)</td>
+              </tr>
+              <tr>
+                <td>Saturated Fat</td>
+                <td>3g (20%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Tans Fat</td>
+                <td>0g</td>
+              </tr>
+
+              <tr>
+                <td>Cholesterol</td>
+                <td>25mg (8DV)</td>
+              </tr>
+
+              <tr>
+                <td>Sodium</td>
+                <td>230mg (10%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Total Carbohydrate</td>
+                <td>30g (11%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Dietary Fiber</td>
+                <td>2g (7%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Total Sugars</td>
+                <td>12g</td>
+              </tr>
+
+              <tr>
+                <td></td>
+                <td>Includes 11 Added Sugars (22%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Protein</td>
+                <td>5g (10%DV)</td>
+              </tr>
+
+              <tr>
+                <td>Vitamin D</td>
+                <td>0%</td>
+              </tr>
+
+              <tr>
+                <td>Calcium</td>
+                <td>2%</td>
+              </tr>
+
+              <tr>
+                <td>Potassium</td>
+                <td>2%</td>
+              </tr>
+
+              <tr>
+                <td>Iron</td>
+                <td>6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="parallax">
+      <div class="scroller">
+      </div>
+    </section>
+
+    </section>
+    <!-- functionality of images changing -->
+    <section class="to-love">
+      <h2 class="love-flavors">MORE FLAVORS TO LOVE</h2>
+      <div class="love-images">
+        <img src="assets/maplebox.png" id="maple" />
+        <img src="assets/cinnamonbox.png" id="cinnamon" />
+      </div>
+    </section>
+
+    <!-- functionality of images changing -->
+    <section class="testimony-section">
+      <div class="testimony">
+        <div class="star-holder">
+          <img src="assets/starblueberry.svg" alt="" width="24px">
+          <img src="assets/starblueberry.svg" alt="" width="24px">
+          <img src="assets/starblueberry.svg" alt="" width="24px">
+          <img src="assets/starblueberry.svg" alt="" width="24px">
+          <img src="assets/starblueberry.svg" alt="" width="24px">
+        </div>
+        <p>Your Blueberry Waffles are delicious!</p>
+        <h2>DIANE, IL</h2>
+      </div>
+      <div class="rect-holder">
+        <div class="rect"></div>
+        <div class="rect"></div>
+        <div class="rect"></div>
+        <div class="rect"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>STAY IN TOUCH</h2>
+    <input placeholder="enter your email" />
+    <button>SUBSCRIBE</button>
+    <nav>
+      <ul>
+        <li><a href="">SNACK'N WAFFLES</a></li>
+        <li><a>STUFFED</a></li>
+        <li><a href="">FIND US</a></li>
+        <li><a>FOOD SERVICE</a></li>
+        <li><a href="">ABOUT US</a></li>
+        <li><a>FAQ</a></li>
+        <li><a href="">CONTACT</a></li>
+
+      </ul>
+
+    </nav>
+    <img src="assets/wafflelogo.webp" class="logo" />
+    <ul class="socials">
       <li>
-        <a class="" href="https://www.instagram.com/snacknwaffles/" target="_blank"
-          rel="noopener">
+        <a class="" href="https://www.instagram.com/snacknwaffles/" target="_blank" rel="noopener">
           <svg class="icon fill-current" aria-hidden="true">
             <use href="#icon-instagram" />
           </svg>
         </a>
       </li>
       <li>
-        <a class="" href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank"
-          rel="noopener">
+        <a class="" href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank" rel="noopener">
           <svg class="icon fill-current" aria-hidden="true">
             <use href="#icon-facebook" />
           </svg>
         </a>
       </li>
       <li>
-        <a class=""" href="https://www.tiktok.com/@snacknwaffles" target="_blank"
-          rel="noopener">
+        <a class=""" href=" https://www.tiktok.com/@snacknwaffles" target="_blank" rel="noopener">
           <svg class="icon fill-current" aria-hidden="true">
             <use href="#icon-tiktok" />
           </svg>
         </a>
       </li>
     </ul>
-
-    <p class="">Stuffed Snack'n Waffles: Protected by U.S. Patent US 11,910,799 &amp; other pending patent
-      applications.</p>
-    <p class="">&copy; Snack'n Waffles <span
-        data-year>2026</span></p>
+    <p>Stuffed Snack'n Waffles: Protected by U.S. Patent US US 11,910,799 & other pending patent applications.</p>
+    <p>©Snack'n Waffles 2026</p>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
+
 
 </html>
