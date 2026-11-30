@@ -130,17 +130,42 @@ header {
     }
 }
 
-/* @media screen and (min-width: 768px){
+button {
+    background-color: var(--blueberry);
+    
+}
+
+.ham {
+    stroke: white;
+    stroke-width: 2;
+    stroke-linecap: "round";
+    background-color: var(--blueberry);
+    width: 2rem;
+    height: 2rem;
+    
+}
+
+@media (max-width: 1000px){
     header nav {
         display: none;
     }
 
     .ham {
         display: block;
-        fill: white;
     }
     
-} */
+}
+
+@media(min-width: 1000px){
+    header nav {
+        display: block;
+    }
+
+    .ham {
+        display: none;
+    }
+    
+}
 
 .search {
     width: 3rem;
