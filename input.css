@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -18,25 +17,24 @@
     --text-lg: 32px;
     --text-big: 46px;
 
-     --font-heading: 'Asap', sans-serif;
-  --font-script: 'Just Another Hand', cursive;
-  --font-body: 'Lato', sans-serif;
-  --font-quote: 'Open Sans', sans-serif;
+    --font-heading: 'Asap', sans-serif;
+    --font-script: 'Just Another Hand', cursive;
+    --font-body: 'Lato', sans-serif;
+    --font-quote: 'Open Sans', sans-serif;
 
-  /* --background-image-* tokens become bg-* utilities: this one is bg-hero.
+    /* --background-image-* tokens become bg-* utilities: this one is bg-hero.
      The gradient layer is the fallback under the photo (purple, then white
      where the wave ends) and hides any sub-pixel gap along the bottom edge.
      The path is relative to the BUILT file, dist/output.css. */
-  --background-image-hero:
-    url('../assets/images/hero-bg.jpg'),
-    linear-gradient(var(--color-purple) 70%, var(--color-white) 70%);
-  
+    --background-image-hero:
+        url('../assets/images/hero-bg.jpg'),
+        linear-gradient(var(--color-purple) 70%, var(--color-white) 70%);
+
 
 }
 
 h1,
-h2
- {
+h2 {
     font-family: var(--font-heading);
     letter-spacing: 1.5px;
 }
@@ -51,7 +49,8 @@ a {
 }
 
 
-li, h3 {
+li,
+h3 {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -78,6 +77,10 @@ body {
 
     & .logo {
         width: 180px;
+    }
+
+    @media (max-width: 1000px) {
+        margin-top: 25%;
     }
 }
 
@@ -132,7 +135,7 @@ header {
 
 button {
     background-color: var(--blueberry);
-    
+
 }
 
 .ham {
@@ -142,10 +145,9 @@ button {
     background-color: var(--blueberry);
     width: 2rem;
     height: 2rem;
-    
 }
 
-@media (max-width: 1000px){
+@media (max-width: 1000px) {
     header nav {
         display: none;
     }
@@ -153,10 +155,10 @@ button {
     .ham {
         display: block;
     }
-    
+
 }
 
-@media(min-width: 1000px){
+@media(min-width: 1000px) {
     header nav {
         display: block;
     }
@@ -164,7 +166,7 @@ button {
     .ham {
         display: none;
     }
-    
+
 }
 
 .search {
@@ -180,7 +182,85 @@ button {
         background-color: #aba5d7;
         cursor: pointer;
     }
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
 }
+
+/* Search dropdown */
+
+.search-dropdown {
+    background-color: var(--blueberry);
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: white solid 1px;
+    padding-top: 2.4%;
+    padding-bottom: 2.5%;
+    padding-inline: var(--padding-md);
+    position: absolute;
+    top: 0px;
+    z-index: 13;
+    width: 100%;
+    animation: fadeIn 0.5s ease-in forwards;
+
+  
+
+    & .blueberry-search {
+        display: flex;
+    flex-direction: row;
+    gap: 5%;
+    align-items: center;
+    width: 70%;
+
+    & img {
+        width: 1.5rem;
+    }
+
+    & input {
+        background-color: var(--blueberry);
+        color: white;
+        font-size: 18px;
+
+        border: var(--blueberry) 2px solid;
+        padding: 5px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        &:focus {
+            border: none;
+        }
+        width: 80%;
+    }
+
+    }
+
+    & svg {
+        stroke: white;
+        stroke-width: 2;
+        stroke-linecap: "round";
+        background-color: var(--blueberry);
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+.x {
+    cursor: pointer;
+}
+
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 
 main {
     z-index: 2;
@@ -202,6 +282,14 @@ main {
     & * {
         z-index: 2;
     }
+
+    @media (max-width: 1000px) {
+        height: 60vh;
+        align-items: normal;
+        padding-top: 25vh;
+    }
+
+
 }
 
 .wave {
@@ -210,6 +298,9 @@ main {
     z-index: 1;
     width: 150%;
 
+    @media (max-width: 1000px) {
+        top: 20vh;
+    }
 }
 
 
@@ -227,6 +318,11 @@ main {
         height: 89%;
         width: 32%;
     }
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
+
 }
 
 .hero-waffle {
@@ -242,6 +338,10 @@ main {
         height: 89%;
         width: 27%;
     }
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
 }
 
 .hero-header {
@@ -252,6 +352,11 @@ main {
     & .padding-side {
         padding-left: 25%;
     }
+
+    @media (max-width: 1000px) {
+        font-size: 60px;
+    }
+
 }
 
 .hero-p {
@@ -264,6 +369,10 @@ main {
     font-size: 36px;
     letter-spacing: normal;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
 }
 
 /* Preview Section */
@@ -273,14 +382,25 @@ main {
     color: black;
     display: flex;
     flex-direction: row;
-    padding-top: 20%;
-    padding-bottom: 10%;
+    padding-top: 20vh;
+    padding-bottom: 10vh;
+
+    @media (max-width: 1000px) {
+        flex-direction: column;
+    }
+
+
 
 
 
     & .left {
         padding-left: 8%;
         width: 55%;
+
+        @media (max-width: 1000px) {
+            width: 100%;
+            padding-left: 0;
+        }
     }
 
     & .right {
@@ -290,10 +410,16 @@ main {
         flex-direction: column;
         gap: 2rem;
 
+        @media (max-width: 1000px) {
+            width: 100%;
+        }
+
         & .right-p {
             color: black;
             letter-spacing: normal;
             font-size: 20px;
+
+
         }
 
         & ul li {
@@ -301,6 +427,14 @@ main {
             list-style-type: circle;
             font-size: 19px;
             line-height: 2;
+
+            @media (max-width: 1000px) {
+                margin-left: 5%;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            padding-inline: 10%;
         }
     }
 
@@ -317,18 +451,26 @@ main {
         border: 4px var(--blueberry) solid;
         cursor: pointer;
     }
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
 }
 
 
 #image-preview-holder {
     width: 80%;
-    height: 60%;
-    margin-bottom: 3%;
+    height: 60vh;
+    margin-bottom: 3vh;
     background-image: url("assets/blueberrybox.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     transition: background-image 2.0s ease-in-out;
+
+    @media (max-width: 1000px) {
+        margin-inline: auto;
+    }
 }
 
 .border-thick {
@@ -339,6 +481,11 @@ main {
     font-size: 66px;
     color: var(--blueberry);
     letter-spacing: normal;
+
+    @media (max-width: 1000px) {
+        font-size: 30px;
+        text-align: center;
+    }
 }
 
 
@@ -367,7 +514,7 @@ main {
     line-height: 1.5;
 
     & p {
-            font-size: 18px;
+        font-size: 18px;
 
     }
 }
@@ -396,9 +543,11 @@ main {
     }
 }
 
-table, th, td {
-  border: none;
-  border-collapse: collapse;
+table,
+th,
+td {
+    border: none;
+    border-collapse: collapse;
 }
 
 table {
@@ -420,17 +569,45 @@ td {
 
 
 .parallax {
-    background-image: url("assets/blueberryparralax.jpg");
-    min-height: 80vh;
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+    height: 80vh;
+    overflow: clip;
+    view-timeline: --luncheon;
+    position: relative;
+
+    @media (max-width: 1000px) {
+        display: none;
+    }
 }
 
-.scroller {
-    background-image: url("assets/blueberryparralax.jpg");
+
+.parallax img {
+    display: block;
+    width: 100%;
+    height: 150%;
+    object-fit: cover;
+    --shift: 50%;
+    animation: drift linear both;
+    animation-timeline: --luncheon;
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -20%;
+    bottom: -20%;
+
 }
+
+
+@keyframes drift {
+    from {
+        transform: translateY(calc(var(--shift) * -1));
+    }
+
+    to {
+        transform: translateY(var(--shift));
+    }
+}
+
 
 
 
@@ -443,6 +620,10 @@ td {
     padding-top: 10%;
     padding-bottom: 10%;
     z-index: 2;
+
+    @media (max-width: 1000px) {
+        height: auto;
+    }
 }
 
 .love-flavors {
@@ -454,8 +635,15 @@ td {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
     padding-inline: 5%;
     position: relative;
+
+
+    @media (max-width: 1000px) {
+        flex-direction: column;
+        position: static;
+    }
 
     & img {
         width: 40%;
@@ -463,9 +651,18 @@ td {
         position: absolute;
         top: 30%;
 
+        @media (max-width: 1000px) {
+            width: 90%;
+            position: static;
+        }
+
         &:hover {
             cursor: pointer;
             width: 42%;
+
+            @media (max-width: 1000px) {
+                width: 90%;
+            }
         }
     }
 }
@@ -541,6 +738,10 @@ footer {
     justify-content: center;
     padding: 3%;
 
+    @media (max-width: 1000px) {
+        text-align: center;
+    }
+
     gap: 1rem;
 
 
@@ -573,6 +774,10 @@ footer {
         padding-top: 10px;
         padding-bottom: 10px;
         width: 40%;
+
+        @media (max-width: 1000px) {
+            width: 90%;
+        }
     }
 
     & button {
@@ -584,6 +789,14 @@ footer {
         width: 40%;
         padding-top: 10px;
         padding-bottom: 10px;
+
+        @media (max-width: 1000px) {
+            width: 90%;
+        }
+
+        &:hover {
+            cursor: pointer;
+        }
 
     }
 
@@ -599,6 +812,11 @@ footer {
             gap: 7%;
             width: 100%;
 
+            @media (max-width: 1000px) {
+                flex-direction: column;
+
+            }
+
 
             & li {
                 text-decoration: none;
@@ -608,6 +826,10 @@ footer {
                 padding-bottom: 4.5%;
                 text-align: center;
                 transition: transform 0.2s ease-in-out;
+
+                @media (max-width: 1000px) {
+                    padding-bottom: 10%;
+                }
             }
 
             & li a {
@@ -631,4 +853,3 @@ footer {
     transition: rotate 0.2s ease-in-out;
     rotate: 90deg;
 }
-

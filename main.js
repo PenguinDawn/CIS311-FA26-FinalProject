@@ -1,7 +1,7 @@
 
 
-const year = document.querySelector('[data-year]');
-if (year) year.textContent = new Date().getFullYear();
+// const year = document.querySelector('[data-year]');
+// if (year) year.textContent = new Date().getFullYear();
 
 
 
@@ -34,7 +34,8 @@ let cinnamonTime;
 
 
 maple.addEventListener("mouseover", () => {
-    const mapleTime = setTimeout(() => {
+    
+    mapleTime = setTimeout(() => {
         maple.src = "assets/maplebag.webp";
     }, 1000);
 });
@@ -45,7 +46,8 @@ maple.addEventListener("mouseleave", () => {
 });
 
 cinnamon.addEventListener("mouseover", () => {
-    const cinnamonTime = setTimeout(() => {
+
+    cinnamonTime = setTimeout(() => {
         cinnamon.src = "assets/cinnamonbag.webp";
     }, 1000);
 });
@@ -110,4 +112,22 @@ five.addEventListener("click", () => {
     remove_class();
     five.classList.add("border-thick");
     preview.style.backgroundImage = "url('assets/blueberrymanywaffles.webp')";
+})
+
+
+// search
+
+const search = document.getElementById("search");
+const x = document.getElementById("x");
+const dropdown = document.getElementById("search-dropdown");
+const logo = document.getElementById("logo");
+
+search.addEventListener("click", () => {
+    dropdown.classList.toggle("hidden");
+    logo.classList.toggle("hidden");
+})
+
+x.addEventListener("click", () => {
+    dropdown.classList.toggle("hidden");
+    logo.classList.toggle("hidden");
 })
